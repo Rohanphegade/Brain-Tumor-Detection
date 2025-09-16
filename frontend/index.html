@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brain Tumor MRI Classification</title>
+    <link rel="stylesheet" href="static/css/style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Brain Tumor MRI Classification</h1>
+            <p>Upload an MRI scan to detect and classify brain tumors</p>
+        </header>
+
+        <main>
+            <div class="upload-section">
+                <div class="upload-box" id="dropZone">
+                    <img id="preview" class="hidden" alt="MRI Preview">
+                    <div class="upload-text" id="uploadText">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="50" height="50" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                            <polyline points="17 8 12 3 7 8"/>
+                            <line x1="12" y1="3" x2="12" y2="15"/>
+                        </svg>
+                        <p>Drag and drop your MRI scan here<br>or <span class="browse">browse files</span></p>
+                    </div>
+                    <input type="file" id="fileInput" accept="image/*" class="hidden">
+                </div>
+                <button id="analyzeBtn" class="hidden">Analyze MRI Scan</button>
+            </div>
+
+            <div id="result" class="result-section hidden">
+                <h2>Analysis Result</h2>
+                <div class="result-content">
+                    <div class="result-item">
+                        <h3>Diagnosis:</h3>
+                        <p id="diagnosis">-</p>
+                    </div>
+                    <div class="result-item">
+                        <h3>Confidence:</h3>
+                        <p id="confidence">-</p>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            <p>© 2025 Brain Tumor Detection Project</p>
+        </footer>
+    </div>
+    <script src="static/js/script.js"></script>
+</body>
+</html>
